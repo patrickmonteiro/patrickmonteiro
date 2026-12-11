@@ -15,7 +15,7 @@ Sou desenvolvedor front-end com foco no ecossistema **Vue.js**, apaixonado por b
  
 Além de atuar como desenvolvedor, compartilho conhecimento por meio do meu **curso Vue.js Expert** — criado para levar desenvolvedores do zero ao nível avançado no ecossistema Vue, independente do ponto de partida.
  
-- 🎓 **+500 alunos** formados no curso Vue.js Expert
+- 🎓 **+300 alunos** cursando no Vue.js Expert
 - 👥 Fundador da **Devs Norte** — comunidade com **+1.000 desenvolvedores**
 - 📍 Pará, Brasil 🇧🇷
 - 📺 Criador de conteúdo no [YouTube](https://www.youtube.com/@PatrickMonteiro)
